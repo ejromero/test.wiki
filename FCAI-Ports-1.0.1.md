@@ -1,13 +1,17 @@
 ## FCAI Ports 1.0.1
-This describes connections to / between FCAI components.
+This list ports used in connections to / between FCAI components.
 
 ---
+### Front-end
+
 #### FCAI UI
 - ambari:30400 (browser & API access)
  
 #### FCAI DB2
 - ambari:30600 (db2 SSL)
 - ambari:30500 (db2 non-SSL)
+
+
 
 ---
 ### Back-end
@@ -46,3 +50,11 @@ This describes connections to / between FCAI components.
 #### Zookeeper
 - master:2181
 - gateway:2181
+
+---
+### Management (Ambari)
+
+#### Ambari
+- ambari:8081 (UI & API)
+- ambari:8440 (agent handshake)
+- ambari:8441 (agent heratbeat)
