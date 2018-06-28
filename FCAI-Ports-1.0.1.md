@@ -1,15 +1,13 @@
-## FCAI Ports
+## FCAI Ports 1.0.1
 This describes connections to / between FCAI components.
 
 ---
-### Front-end
-
-
 #### FCAI UI
-- docker_host:30400
+- ambari:30400 (browser & API access)
  
-#### FCAI DB
-- docker_host:30600
+#### FCAI DB2
+- ambari:30600 (db2 SSL)
+- ambari:30500 (db2 non-SSL)
 
 ---
 ### Back-end
