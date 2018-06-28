@@ -22,11 +22,14 @@ This describes connections to / between FCAI components.
 - master:50470 (dfs.namenode.https-address)
 - master:8020 (dfs.namenode.rpc-address)
 
-
 #### YARN
 - master:8188 (yarn.timeline-service.webapp.address)
 - master:8190 (yarn.timeline-service.webapp.https.address)
-- 
+- master:8030 (yarn.resourcemanager.scheduler.address)
+- master:8025 (yarn.resourcemanager.resource-tracker.address)
+- master:8050 (yarn.resourcemanager.address)
+- master:8141 (yarn.resourcemanager.admin.address)
+- gateway:45454 (yarn.nodemanager.address)
 
 #### Zookeeper
 - master:2181
