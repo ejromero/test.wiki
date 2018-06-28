@@ -33,6 +33,11 @@ This describes connections to / between FCAI components.
 - master:10020 (mapreduce.jobhistory.address)
 - gateway:13562 (mapreduce.shuffle.port)
 
+#### Hive
+- master:10001 (hive.server2.thrift.http.port)
+- master:9083 (hive.metastore)
+- master:50111 (webhcat templeton)
+
 #### Zookeeper
 - master:2181
 - gateway:2181
