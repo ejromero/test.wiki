@@ -38,6 +38,11 @@ This describes connections to / between FCAI components.
 - master:9083 (hive.metastore)
 - master:50111 (webhcat templeton)
 
+#### Spark
+- master:18081 (spark.history.ui)
+- master:4038 (spark.thriftserver.ui)
+- master:10016 (hive.server2.thrift.port)
+
 #### Zookeeper
 - master:2181
 - gateway:2181
