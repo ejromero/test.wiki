@@ -31,6 +31,10 @@ This describes connections to / between FCAI components.
 - master:8141 (yarn.resourcemanager.admin.address)
 - gateway:45454 (yarn.nodemanager.address)
 
+#### MapReduce
+- master:10020 (mapreduce.jobhistory.address)
+- gateway:13562 (mapreduce.shuffle.port)
+
 #### Zookeeper
 - master:2181
 - gateway:2181
