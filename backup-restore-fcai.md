@@ -1,5 +1,4 @@
-# Backing up and restoring FCAI components
-If something bad happens, what do you need as backup and how do you recover?
+# Backing up FCAI 1.0.1
 
 ## Front-end
 - User registry (LDAP) options
@@ -16,14 +15,12 @@ If something bad happens, what do you need as backup and how do you recover?
 
 ## Back-end (IOP)
 - Data
-  - HDFS. Options:
-    - Backup the HDFS as mounted on the gateway: _/mnt/hdfs_
+  - HDFS
     - Backup the Namenode and Datanode directories
       - ambari:/hadoop/hdfs/data
       - gateway:/hadoop/hdfs/data
       - master:/hadoop/hdfs/namenode
-    - Copy to a backup HDFS cluster: _hadoop distcp <srcurl> <desturl>_
-  - Hive
+  - Hive metastore
 - IOP cluster configuration
   - Ambari PostgreSQL database (refer to https://www.postgresql.org/docs/9.2/static/backup.html for backup options, e.g. _pg_dumpall_ or file system level backup)
     - If the file system level option is chosen, backup _/var/lib/pgsql/data_
