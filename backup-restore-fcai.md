@@ -2,7 +2,9 @@
 If something bad happens, what do you need as backup and how do you recover?
 
 ## Front-end things to back up
-- Registered users (LDAP entries)
+- User registry (LDAP) options
+  - LDIF backup via slapcat, restore via slapadd
+  - backup, restore openldap back-end DBs at /var/lib/ldap 
 - docker volumes
   - docker_host:/amldb (AML DB2 database)
   - docker_host:/amlcerts (certificates)
