@@ -18,10 +18,28 @@ If something bad happens, what do you need as backup and how do you recover?
 - Data
   - HDFS
   - Hive
-- Configuration
-  - Ambari PostgreSQL database (refer to https://www.postgresql.org/docs/9.2/static/backup.html for backup option, e.g. _pg_dumpall_ or file system level backup)
+- IOP cluster configuration
+  - Ambari PostgreSQL database (refer to https://www.postgresql.org/docs/9.2/static/backup.html for backup options, e.g. _pg_dumpall_ or file system level backup)
     - If the file system level option is chosen, backup _/var/lib/pgsql/data_
-  - IOP service configuration directories
+  - IOP master services configuration directories
+    -  master:/etc/hadoop/4.2.5.0-0000/0/
+    -  mnaster:/etc/hbase/4.2.5.0-0000/0/
+    -  master:/etc/hive/4.2.5.0-0000/0/
+    -  master:/etc/hive2/4.2.5.0-0000/0/
+    -  master:/etc/pig/4.2.5.0-0000/0/
+    -  master:/etc/spark2/4.2.5.0-0000/0/
+    -  master:/etc/zookeeper/4.2.5.0-0000/0/
+  - IOP slave services configuration directories
+    - /etc/alternatives/hadoop-conf/
+    - /etc/flume/4.2.5.0-0000/0/
+    - /etc/hadoop/4.2.5.0-0000/0/
+    - /etc/hbase/4.2.5.0-0000/0/
+    - /etc/hive/4.2.5.0-0000/0
+    - /etc/hive2/4.2.5.0-0000/0/
+    - /etc/pig/4.2.5.0-0000/0/
+    - /etc/slider/4.2.5.0-0000/0/
+    - /etc/spark2/4.2.5.0-0000/0/
+    - /etc/zookeeper/4.2.5.0-0000/0/
 - Software
   - FCAI
     - master
