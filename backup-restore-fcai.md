@@ -17,9 +17,9 @@
 - Data
   - HDFS
     - Backup the Namenode and Datanode directories
-      - ambari:/hadoop/hdfs/data
-      - gateway:/hadoop/hdfs/data
-      - master:/hadoop/hdfs/namenode
+      - ambari:/hadoop/hdfs/
+      - gateway:/hadoop/hdfs/
+      - master:/hadoop/hdfs/
   - Hive metastore
     - use _mysqldump_ on the master to create a backup file, e.g, _/usr/bin/mysqldump hive > hive_metastore_backup.sql_
 - IOP cluster configuration
@@ -54,6 +54,15 @@
     - gateway:/etc/zookeeper/4.2.5.0-0000/0/
 - Software
   - FCAI
-    - master
-    - gateway
-  - IOP
+    - master:/opt/ibm/aml
+    - gateway:/opt/ibm/aml
+    - gateway:/home/spark/code
+    - ambari:/opt/ibm/aml
+    - ambari:/opt/ibm/fci
+    - Utilities
+      - ambari:/ibm/aml
+      - gateway:/ibm/aml
+  - Software repositories
+    - ambari:/var/www
+  - R libraries
+    - gateway:/usr/lib64/R/library
