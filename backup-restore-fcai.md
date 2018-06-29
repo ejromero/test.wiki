@@ -30,16 +30,16 @@ If something bad happens, what do you need as backup and how do you recover?
     -  master:/etc/spark2/4.2.5.0-0000/0/
     -  master:/etc/zookeeper/4.2.5.0-0000/0/
   - IOP slave services configuration directories
-    - /etc/alternatives/hadoop-conf/
-    - /etc/flume/4.2.5.0-0000/0/
-    - /etc/hadoop/4.2.5.0-0000/0/
-    - /etc/hbase/4.2.5.0-0000/0/
-    - /etc/hive/4.2.5.0-0000/0
-    - /etc/hive2/4.2.5.0-0000/0/
-    - /etc/pig/4.2.5.0-0000/0/
-    - /etc/slider/4.2.5.0-0000/0/
-    - /etc/spark2/4.2.5.0-0000/0/
-    - /etc/zookeeper/4.2.5.0-0000/0/
+    - gateway:/etc/alternatives/hadoop-conf/
+    - gateway:/etc/flume/4.2.5.0-0000/0/
+    - gateway:/etc/hadoop/4.2.5.0-0000/0/
+    - gateway:/etc/hbase/4.2.5.0-0000/0/
+    - gateway:/etc/hive/4.2.5.0-0000/0
+    - gateway:/etc/hive2/4.2.5.0-0000/0/
+    - gateway:/etc/pig/4.2.5.0-0000/0/
+    - gateway:/etc/slider/4.2.5.0-0000/0/
+    - gateway:/etc/spark2/4.2.5.0-0000/0/
+    - gateway:/etc/zookeeper/4.2.5.0-0000/0/
 - Software
   - FCAI
     - master
