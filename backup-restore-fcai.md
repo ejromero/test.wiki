@@ -21,6 +21,7 @@
       - gateway:/hadoop/hdfs/data
       - master:/hadoop/hdfs/namenode
   - Hive metastore
+    - use _mysqldump_ on the master to create a backup file, e.g, _/usr/bin/mysqldump hive > hive_metastore_backup.sql_
 - IOP cluster configuration
   - Ambari PostgreSQL database (refer to https://www.postgresql.org/docs/9.2/static/backup.html for backup options, e.g. _pg_dumpall_ or file system level backup)
     - If the file system level option is chosen, backup _/var/lib/pgsql/data_
